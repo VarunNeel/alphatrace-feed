@@ -1,1 +1,1 @@
-{"mode":"run","universe":2612,"sources":{"gnews":{"ok":true,"msg":""},"yahoo":{"ok":true,"msg":""}},"news":{"ok":590,"fail":0,"empty":10},"fund":{"ok":300,"fail":0},"groups":{"ok":267,"fail":0},"at":1796594811}
+{"mode":"run","universe":2613,"sources":{"gnews":{"ok":true,"msg":""},"yahoo":{"ok":true,"msg":""}},"news":{"ok":588,"fail":0,"empty":12},"fund":{"ok":298,"fail":2},"groups":{"ok":267,"fail":0},"at":1796701721}
