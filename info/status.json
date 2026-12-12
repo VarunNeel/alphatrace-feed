@@ -1,1 +1,1 @@
-{"mode":"run","universe":2620,"sources":{"gnews":{"ok":false,"msg":"stopped after 25 failures in a row (rate-limited?)"},"yahoo":{"ok":true,"msg":""}},"news":{"ok":0,"fail":28,"empty":0},"fund":{"ok":300,"fail":0},"groups":{"ok":229,"fail":38},"at":1796974469}
+{"mode":"run","universe":2619,"sources":{"gnews":{"ok":true,"msg":""},"yahoo":{"ok":true,"msg":""}},"news":{"ok":590,"fail":0,"empty":10},"fund":{"ok":300,"fail":0},"groups":{"ok":267,"fail":0},"at":1797059788}
