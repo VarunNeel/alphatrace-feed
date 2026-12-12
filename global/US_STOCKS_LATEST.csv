@@ -15,7 +15,6 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-07,128.36,128.36,130.13,127.53,129.68,3088700,AEP.US,American Electric Power,US Stocks,United States
 2026-12-07,124.88,124.88,126.15,124.65,124.98,2168100,AFL.US,Aflac,US Stocks,United States
 2026-12-07,79.05,79.05,81.35,78.92,81.08,3278900,AIG.US,American International Group,US Stocks,United States
-2026-12-07,314.34,314.34,324.18,313.7,324.18,360300,AIZ.US,Assurant,US Stocks,United States
 2026-12-07,291.02,291.02,297.22,290.95,295.74,1033700,AJG.US,Arthur J. Gallagher & Co.,US Stocks,United States
 2026-12-07,107.22,107.22,109.7,106.29,109.27,5249900,AKAM.US,Akamai Technologies,US Stocks,United States
 2026-12-07,84.42,84.42,84.49,82.49,83.07,2073400,ALB.US,Albemarle Corporation,US Stocks,United States
@@ -518,7 +517,6 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-08,126.19,126.19,128.17,125.85,127.42,2479500,AEP.US,American Electric Power,US Stocks,United States
 2026-12-08,125.01,125.01,125.65,124.19,124.84,2229600,AFL.US,Aflac,US Stocks,United States
 2026-12-08,79.28,79.28,79.51,78.63,78.9,2631900,AIG.US,American International Group,US Stocks,United States
-2026-12-08,314.42,314.42,315.67,311.92,314.1,270500,AIZ.US,Assurant,US Stocks,United States
 2026-12-08,289.47,289.47,291.99,288.7,289.82,1328600,AJG.US,Arthur J. Gallagher & Co.,US Stocks,United States
 2026-12-08,113.62,113.62,114.37,108.84,109.49,10452400,AKAM.US,Akamai Technologies,US Stocks,United States
 2026-12-08,79.71,79.71,84.39,78.78,84.34,2527900,ALB.US,Albemarle Corporation,US Stocks,United States
@@ -1021,7 +1019,6 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-09,127.67,127.67,128.07,124.46,125.76,5362300,AEP.US,American Electric Power,US Stocks,United States
 2026-12-09,124.53,124.53,125.61,123.84,124.72,1716600,AFL.US,Aflac,US Stocks,United States
 2026-12-09,78.79,78.79,79.68,78.19,79.2,2791100,AIG.US,American International Group,US Stocks,United States
-2026-12-09,313.22,313.22,315.61,310.2,314.18,367000,AIZ.US,Assurant,US Stocks,United States
 2026-12-09,283.75,283.75,291.09,282.63,289.72,1252000,AJG.US,Arthur J. Gallagher & Co.,US Stocks,United States
 2026-12-09,113.8,113.8,114.84,111.31,112.78,6491000,AKAM.US,Akamai Technologies,US Stocks,United States
 2026-12-09,81.84,81.84,82.27,79.64,80.8,1810800,ALB.US,Albemarle Corporation,US Stocks,United States
@@ -1524,7 +1521,6 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-10,124.07,124.07,127.0,123.96,126.39,4462500,AEP.US,American Electric Power,US Stocks,United States
 2026-12-10,119.77,119.77,123.84,119.16,123.55,1718200,AFL.US,Aflac,US Stocks,United States
 2026-12-10,75.69,75.69,78.4,75.48,78.02,3580300,AIG.US,American International Group,US Stocks,United States
-2026-12-10,305.79,305.79,312.55,304.95,311.01,424500,AIZ.US,Assurant,US Stocks,United States
 2026-12-10,278.65,278.65,283.13,275.66,280.69,1023700,AJG.US,Arthur J. Gallagher & Co.,US Stocks,United States
 2026-12-10,107.94,107.94,113.62,107.73,113.38,5278900,AKAM.US,Akamai Technologies,US Stocks,United States
 2026-12-10,78.16,78.16,81.51,77.63,79.99,2243700,ALB.US,Albemarle Corporation,US Stocks,United States
@@ -2027,7 +2023,6 @@ Date,Adj Close,Close,High,Low,Open,Volume,SYMBOL,NAME,GROUP,COUNTRY
 2026-12-11,121.17,121.17,125.88,121.09,125.88,3425900,AEP.US,American Electric Power,US Stocks,United States
 2026-12-11,117.03,117.03,119.52,117.0,118.87,1855100,AFL.US,Aflac,US Stocks,United States
 2026-12-11,74.5,74.5,75.57,74.34,75.09,4986800,AIG.US,American International Group,US Stocks,United States
-2026-12-11,300.1,300.1,306.49,299.92,306.49,376400,AIZ.US,Assurant,US Stocks,United States
 2026-12-11,276.24,276.24,281.18,275.91,278.49,945100,AJG.US,Arthur J. Gallagher & Co.,US Stocks,United States
 2026-12-11,109.33,109.33,112.87,107.12,109.23,6267000,AKAM.US,Akamai Technologies,US Stocks,United States
 2026-12-11,78.61,78.61,79.76,78.16,78.74,2037600,ALB.US,Albemarle Corporation,US Stocks,United States
