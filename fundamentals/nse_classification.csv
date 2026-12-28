@@ -260,6 +260,7 @@ ANDHRSUGAR,The Andhra Sugars Limited,INE715B01021,EQ,Commodities,Chemicals,Chemi
 ANDREWYU,Andrew Yule & Company Limited,INE449C01025,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Tea & Coffee,bse:ComHeader
 ANGELONE,Angel One Limited,INE732I01021,EQ,Financial Services,Financial Services,Capital Markets,Stockbroking & Allied,bse:ComHeader
 ANIKINDS,Anik Industries Limited,INE087B01017,EQ,Services,Services,Commercial Services & Supplies,Trading & Distributors,bse:ComHeader
+ANJALILAB,Anjali LabTech Limited,INE1L8901028,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,bse:ComHeader
 ANMOL,Anmol India Limited,INE02AR01019,BE,Energy,Oil Gas & Consumable Fuels,Consumable Fuels,Trading Coal,bse:ComHeader
 ANNU,Annu Projects Limited,INE103001017,EQ,Industrials,Construction,Construction,Civil Construction,bse:ComHeader
 ANSALBU,Ansal Buildwell Limited,INE030C01015,EQ,Consumer Discretionary,Realty,Realty,Residential Commercial Projects,bse:ComHeader
@@ -2627,6 +2628,7 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
+MITTAL,Mittal Life Style Limited,INE997Y01035,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,yahoo:Textile Manufacturing (matches 84% of 120 BSE-classified stocks)
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 UNIVAFOODS,,,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
