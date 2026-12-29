@@ -70,6 +70,7 @@ MASKINVEST,Mask Investments Limited,INE885F01015,EQ,Financial Services,Financial
 MBAPL,Madhya Bharat Agro Products Limited,INE900L01028,EQ,Commodities,Chemicals,Fertilizers & Agrochemicals,Fertilizers,override
 MCL,M TEK COPPER LIMITED,INE813V01022,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Copper,kept:yahoo:Copper (matches 67% of 3 BSE-classified stocks)
 MITCON,MITCON Consultancy & Engineering Services Limited,INE828O01033,EQ,Industrials,Construction,Construction,Civil Construction,kept:yahoo:Engineering & Construction (matches 70% of 96 BSE-classified stocks)
+MITTAL,Mittal Life Style Limited,INE997Y01035,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,kept:yahoo:Textile Manufacturing (matches 84% of 120 BSE-classified stocks)
 MMP,MMP Industries Limited,INE511Y01018,EQ,Commodities,Metals & Mining,Non - Ferrous Metals,Aluminium,kept:yahoo:Aluminum (matches 64% of 11 BSE-classified stocks)
 MOKSH,Moksh Ornaments Limited,INE514Y01020,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,kept:yahoo:Luxury Goods (matches 95% of 38 BSE-classified stocks)
 NBIFIN,N. B. I. Industrial Finance Company Limited,INE365I01020,EQ,Financial Services,Financial Services,Finance,Investment Company,override
@@ -2628,7 +2629,6 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
-MITTAL,Mittal Life Style Limited,INE997Y01035,EQ,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,yahoo:Textile Manufacturing (matches 84% of 120 BSE-classified stocks)
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
 UNIVAFOODS,,,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,override
