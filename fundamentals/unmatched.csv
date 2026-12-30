@@ -10,6 +10,7 @@ NOVARTIND,,not in NSE's equity list (ETF / fund / bond / other instrument)
 ROML,,not in NSE's equity list (ETF / fund / bond / other instrument)
 SHUKRAPHAR,,not in NSE's equity list (ETF / fund / bond / other instrument)
 TAJGVK,,not in NSE's equity list (ETF / fund / bond / other instrument)
+TCIEXP,,not in NSE's equity list (ETF / fund / bond / other instrument)
 UMIYA-MRO,,not in NSE's equity list (ETF / fund / bond / other instrument)
 VIRAT,,not in NSE's equity list (ETF / fund / bond / other instrument)
 AARNAV,INE750R01016,"classified, but no shares/float from any source"
@@ -65,6 +66,7 @@ ITL,INE478D01014,"classified, but no shares/float from any source"
 JKSHAH,INE2OD001016,"classified, but no shares/float from any source"
 JPL,INE0BJO01010,"classified, but no shares/float from any source"
 KARAMTARA,INE590T01012,"classified, but no shares/float from any source"
+KBUILD,INE1L6W01015,"classified, but no shares/float from any source"
 KHAZANCHI,INE0OWC01011,"classified, but no shares/float from any source"
 KIRANVYPAR,INE555P01013,"classified, but no shares/float from any source"
 KLBRENG-B,INE338F01015,"classified, but no shares/float from any source"
@@ -116,6 +118,7 @@ SWARA,INE1CDT01026,"classified, but no shares/float from any source"
 TANAA,INE692C01020,"classified, but no shares/float from any source"
 TANFACIND,INE639B01023,"classified, but no shares/float from any source"
 TCC,INE887D01024,"classified, but no shares/float from any source"
+TCIEXG,INE586V01016,"classified, but no shares/float from any source"
 TEMPSENS,INE1KZI01025,"classified, but no shares/float from any source"
 TIERAMET,INE2S5801018,"classified, but no shares/float from any source"
 TIMEX,INE064A01026,"classified, but no shares/float from any source"
