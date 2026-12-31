@@ -2062,6 +2062,7 @@ SCILAL,Shipping Corporation of India Land and Assets Limited,INE0PB301013,EQ,Fin
 SCODATUBES,Scoda Tubes Limited,INE090501011,EQ,Industrials,Capital Goods,Industrial Products,Iron & Steel Products,bse:ComHeader
 SCPL,Sheetal Cool Products Limited,INE501Y01019,BE,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Dairy Products,bse:ComHeader
 SDBL,Som Distilleries & Breweries Limited,INE480C01038,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Beverages,Breweries & Distilleries,bse:ComHeader
+SDE,Sagar Defence Engineering Limited,INE0H1W01021,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,bse:ComHeader
 SEAMECLTD,Seamec Limited,INE497B01018,EQ,Services,Services,Transport Services,Shipping,bse:ComHeader
 SECMARK,SecMark Consultancy Limited,INE0BTM01013,EQ,Information Technology,Information Technology,IT - Software,Computers - Software & Consulting,bse:ComHeader
 SECURKLOUD,SECUREKLOUD TECHNOLOGIES LIMITED,INE650K01021,EQ,Information Technology,Information Technology,IT - Services,IT Enabled Services,bse:ComHeader
@@ -2389,6 +2390,7 @@ TIPSMUSIC,Tips Music Limited,INE716B01029,EQ,Consumer Discretionary,Media Entert
 TIRUMALCHM,Thirumalai Chemicals Limited,INE338A01024,EQ,Commodities,Chemicals,Chemicals & Petrochemicals,Commodity Chemicals,bse:ComHeader
 TITAGARH,TITAGARH RAIL SYSTEMS LIMITED,INE615H01020,EQ,Industrials,Capital Goods,Industrial Manufacturing,Railway Wagons,bse:ComHeader
 TITAN,Titan Company Limited,INE280A01028,EQ,Consumer Discretionary,Consumer Durables,Consumer Durables,Gems Jewellery And Watches,bse:ComHeader
+TITANSEC,Titan Securities Limited,INE090D01017,EQ,Financial Services,Financial Services,Finance,Non Banking Financial Company (NBFC),bse:ComHeader
 TMB,Tamilnad Mercantile Bank Limited,INE668A01016,EQ,Financial Services,Financial Services,Banks,Private Sector Bank,bse:ComHeader
 TMCINDIA,TMC Transformers (India) Limited,INE1EKW01013,EQ,Industrials,Capital Goods,Electrical Equipment,Heavy Electrical Equipment,bse:ComHeader
 TMCV,Tata Motors Limited,INE1TAE01010,EQ,Industrials,Capital Goods,Agricultural Commercial & Construction Vehicles,Commercial Vehicles,bse:ComHeader
@@ -2630,7 +2632,6 @@ ZUARI,Zuari Agro Chemicals Limited,INE840M01016,EQ,Commodities,Chemicals,Fertili
 ZUARIIND,ZUARI INDUSTRIES LIMITED,INE217A01012,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Agricultural Food & other Products,Sugar,bse:ComHeader
 ZYDUSLIFE,Zydus Lifesciences Limited,INE010B01027,EQ,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,bse:ComHeader
 ZYDUSWELL,Zydus Wellness Limited,INE768C01028,EQ,Fast Moving Consumer Goods,Fast Moving Consumer Goods,Food Products,Packaged Foods,bse:ComHeader
-SDE,Sagar Defence Engineering Limited,INE0H1W01021,EQ,Industrials,Capital Goods,Aerospace & Defense,Aerospace & Defense,yahoo:Aerospace & Defense (matches 86% of 21 BSE-classified stocks)
 SUPREET,Supreet Chemicals Limited,INE0LDS01021,EQ,Commodities,Chemicals,Unclassified,Unclassified,"yahoo:Specialty Chemicals (sector only, 73% of 132)"
 LASA,,,BE,Healthcare,Healthcare,Pharmaceuticals & Biotechnology,Pharmaceuticals,override
 SELMC,,,BE,Consumer Discretionary,Textiles,Textiles & Apparels,Other Textile Products,override
